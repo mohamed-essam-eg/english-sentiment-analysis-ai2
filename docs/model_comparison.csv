@@ -1,0 +1,8 @@
+Model Key,Model,Full Name,Status,Device,Accuracy,Precision,Recall,F1-Score,Train Time (s),Inference (ms/sample),Model Size (MB),Parameters
+tfidf_logreg,TF-IDF (LR),TF-IDF + Logistic Regression (Baseline),Executed,CPU,0.8893,0.8907,0.8891,0.8899,21.94,0.0004,2.56,50001.0
+distilbert,DistilBERT,DistilBERT (distilbert-base-uncased),Pending Colab GPU Run,,,,,,,,,
+bert,BERT-base,BERT-base (bert-base-uncased),Pending Colab GPU Run,,,,,,,,,
+roberta,RoBERTa,RoBERTa-base (roberta-base),Pending Colab GPU Run,,,,,,,,,
+albert,ALBERT,ALBERT-base-v2 (albert-base-v2),Pending Colab GPU Run,,,,,,,,,
+electra,ELECTRA,ELECTRA-small (google/electra-small-discriminator),Pending Colab GPU Run,,,,,,,,,
+deberta,DeBERTa-v3,DeBERTa-v3-small (microsoft/deberta-v3-small),Pending Colab GPU Run,,,,,,,,,
